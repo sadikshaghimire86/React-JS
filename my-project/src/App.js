@@ -1,4 +1,5 @@
 import Bmi from "./Bmi";
+import Joke from "./joke";
 import Login from "./loginpage";
 import Temperature from "./Temp";
 
@@ -8,6 +9,7 @@ function App() {
     <Login/>
     <Bmi/>
     <Temperature/>
+    <Joke/>
     </>
   );
 }
